@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "manzi-news-aggregator"
+version = "0.1.0"
+description = "Fetch top headlines from multiple RSS sources in your terminal — no API key required."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Manzi Olivier", email = "manzi.dior@gmail.com" }]
+keywords = ["cli", "python", "manzi-olivier"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Environment :: Console",
+  "Operating System :: OS Independent",
+]
+dependencies = []
+
+[project.scripts]
+news-aggregator = "aggregator:main"
+
+[project.urls]
+Homepage = "https://github.com/Manzi-ol/news-aggregator"
+Releases = "https://github.com/Manzi-ol/news-aggregator/releases"
+
+[tool.setuptools]
+py-modules = ["aggregator"]

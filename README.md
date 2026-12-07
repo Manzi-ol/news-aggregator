@@ -69,3 +69,12 @@ Uses Python standard library only — `xml.etree`, `urllib`, `csv`. No pip insta
 ---
 
 *Part of [Manzi's 100 GitHub Projects Roadmap](https://github.com/Manzi-ol) · Project #21*
+
+## Install
+
+```bash
+pip install manzi-news-aggregator
+news-aggregator --help
+```
+
+Prebuilt wheels and sdists are attached to every GitHub Release. `publish.yml` ships the package to PyPI via Trusted Publishing (no API token).
